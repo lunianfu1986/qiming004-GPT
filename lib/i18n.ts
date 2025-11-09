@@ -1,0 +1,1 @@
+export type Locale='zh-CN'|'zh-TW'|'en'; export const t=(l:Locale)=>({title:'Qiming',subtitle:'全球华人起名站',surname:'姓氏',gender:'性别',style:'风格',start:'开始起名',generate:'生成候选',candidates:'候选名字',copy:'复制',copied:'已复制',favorites:'收藏',compare:'对比',disclaimer:'仅供灵感参考'});
